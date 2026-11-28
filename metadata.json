@@ -1,0 +1,6 @@
+{
+  "name": "星穹圣诞树",
+  "description": "手势交互控制的3D光影圣诞树，支持摄像头手势识别、星尘绽放、极光粒子与多主题切换。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
